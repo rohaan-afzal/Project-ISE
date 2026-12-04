@@ -103,7 +103,8 @@ qt_add_executable(increment111
     Frontend/BillDialog.cpp
     Frontend/EditOrderDialog.h
     Frontend/EditOrderDialog.cpp
-
+    Frontend/EdgeDrawer.h
+    Frontend/EdgeDrawer.cpp
 )
 
 target_link_libraries(increment111

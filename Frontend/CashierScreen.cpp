@@ -92,11 +92,12 @@ void CashierScreen::setupUi()
     boldFont.setBold(true);
     m_orderIdLabel->setFont(boldFont);
 
+
     m_customerNameInput = new QLineEdit(this);
-    m_customerNameInput->setPlaceholderText("Customer (max 4 letters)");
-    m_customerNameInput->setMaxLength(4);
+    m_customerNameInput->setPlaceholderText("Customer (max 10 letters)");
+    m_customerNameInput->setMaxLength(10);
     m_customerNameInput->setValidator(
-        new QRegularExpressionValidator(QRegularExpression("[A-Za-z]{0,4}"), m_customerNameInput));
+        new QRegularExpressionValidator(QRegularExpression("[A-Za-z]{0,10}"), m_customerNameInput));
 
     m_customerPhoneInput = new QLineEdit(this);
     m_customerPhoneInput->setPlaceholderText("Phone (max 11 digits)");
